@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VOGUE Magazine - 패션과 뷰티 트렌드를 소개하는 매거진">
+    <meta name="keywords" content="보그, VOGUE, Magazine, 패션, 뷰티, 트렌드, 매거진">
+    <title>VOGUE Magazine</title>
+
+    <!-- css -->
+    <link rel="stylesheet" href="/vogue_magazine/css/reset.css">
+    <link rel="stylesheet" href="/vogue_magazine/css/main.css">
+
+    <!-- font -->
+    <link href="https://fonts.googleapis.com/css2?family=GFS+Didot&display=swap" rel="stylesheet">
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+
+    <!-- gsap -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js'></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js'></script>
+
+    <!-- js -->
+    <script src="/vogue_magazine/js/main.js"></script>
+</head>
+<body>
+    <!-- 해상도 안내 모달  -->
+    <div id="modal">
+        <div class="modal_content">
+            <p>본 프로젝트는 프리디자인 단계에서 설정된 <strong>1920x1080 표준 해상도에</strong> 최적화된 환경으로 제작되었습니다. </p>
+            <button onclick="closeModal()">PROJECT ENTER</button>
+        </div>
+    </div>
+
+    <!-- 인트로 -->
+    <div id="intro_wrap">
+        <div class="intro_des">
+            Fashion is the language. VOGUE is the voice
+        </div>
+        <div class="vogue_title">
+            <p>V</p>
+            <p class="letter_effect">
+                <span class="letter_o">O</span>
+                <span class="letter_shape">
+                    <img src="/vogue_magazine/images/intro_O_img.png" alt="알파벳 O안의 사진">
+                </span>
+            </p>
+            <p>G</p>
+            <p>U</p>
+            <p>E</p>
+        </div>
+        <div class="fashion_week_text">
+            <p class="fashion_week_title">VOGUE</p>            
+            <p>2026 F/W FASHION WEEK</p>            
+            <p>LONDON <span>09.22 - 09.28</span></p>   
+        </div>
+    </div>
+
+    <!-- 연대기 -->
+    <div id="history_wrap">
+        <div class="history_info">
+            <div class="year_container">
+                <div class="years">
+                    <p>1988</p>
+                    <p>2000</p>
+                    <p>2009</p>
+                    <p>2016</p>
+                </div>
+            </div>
+            <div class="history_des_container">
+                <div class="history_des">
+                    <div class="history_des_inner">
+                        <div>
+                            <p>Anna Wintour</p>
+                            <img src="/vogue_magazine/images/history_1988_00.png" alt="1988년도 연대기 사진">
+                        </div>
+                        <div>
+                            <img src="/vogue_magazine/images/history_1988_01.png" alt="1988년도 연대기 사진">
+                            <p>“Power is part of fashion”</p>
+                        </div>
+                    </div>
+                    <div class="history_des_inner">
+                        <div>
+                            <p>20개국 이상에서 보그 현지판 출간</p>
+                            <img src="/vogue_magazine/images/history_2000_00.png" alt="2000년도 연대기 사진">
+                        </div>
+                        <div>
+                            <img src="/vogue_magazine/images/history_2000_01.png" alt="2000년도 연대기 사진">
+                            <p>Vogue Runway</p>
+                        </div>
+                    </div>
+                    <div class="history_des_inner">
+                        <div>
+                            <p>더 셉템버 이슈 공개</p>
+                            <img src="/vogue_magazine/images/history_2009_00.png" alt="2009년도 연대기 사진">
+                        </div>
+                        <div>
+                            <img src="/vogue_magazine/images/history_2009_01.png" alt="2009년도 연대기 사진">
+                            <p>9월호 제작 과정 다큐멘터리</p>
+                        </div>
+                    </div>
+                    <div class="history_des_inner">
+                        <div>
+                            <p>100년 역사 특별 기념전</p>
+                            <img src="/vogue_magazine/images/history_2016_00.png" alt="2016년도 연대기 사진">
+                        </div>
+                        <div>
+                            <img src="/vogue_magazine/images/history_2016_01.png" alt="2016년도 연대기 사진">
+                            <p>디지털 중심 전략 종이잡지 발행 감소</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 패션 인트로 검정색 배경 -->
+    <div id="fashion_intro_wrap"></div>
+
+    <!-- 패션 컨텐츠 -->
+    <div id="fashion_contents_wrap">
+        <!-- 패션 컨텐츠 inner 컨테이너 *5 -->
+        <div class="fashion_contents_container">
+            <!-- 패션 컨텐츠 카테고리-->
+            <section id="fashion_category">
+                <div class="fashion_intro_video">
+                    <video id="fashionVideo" preload="auto" autoplay muted loop>
+                        <source src="/vogue_magazine/images/fashion.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="fashion_category_des">
+                    “Fresh styles arrive weekly, 
+                    <br>inspired by our community&rsquo;s favorite looks.
+                    <br>Discover your next go-to outfit today.”
+                </div>
+                <div class="fashion_shape_container">
+                    <div class="fashion_shape_left"></div>
+                    <div class="fashion_shape_right"></div>
+                </div>
+                <div class="fashion_category_title">Fashion</div>
+            </section>
+
+            <!-- 패션 트렌드1 -->
+            <section id="fashion_trend1">
+                <div class="trend_title">Trends</div>
+                <div class="trend_item_00 trend1">
+                    <div class="trend_img">
+                        <img src="/vogue_magazine/images/trend_img_00.png" alt="패션 트렌드 이미지">
+                    </div>
+                    <div class="trend_text_00 trend_textbox">
+                        <p class="trend_sub_title"> 
+                            <span>분위기 바꿔줄</span>
+                            <span>가을 트렌드</span>
+                        </p>
+                        <p class="trend_des">
+                            <span>불완전함의 미학.</span>
+                            <span>거칠게 풀린 실루엣, </span>
+                            <span>의도된 비대칭.</span>
+                            <span>정제되지 않은 텍스처 속</span>
+                            <span>새로운 균형이 시작된다.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="trend_item_01 trend1">
+                    <div class="trend_img">
+                        <img src="/vogue_magazine/images/trend_img_01.png" alt="패션 트렌드 이미지">
+                    </div>
+                    <div class="trend_text_01 trend_textbox">
+                        <p class="trend_sub_title"> 
+                            <span>올해 우리의 옷 입는</span>
+                            <span>방식을 결정할 runway</span>
+                        </p>
+                        <p class="trend_des">
+                            <span>상상하지 못한 조합</span>
+                            <span>예상치 못한 무드.</span>
+                            <span>이 런웨이는 익숙함</span>
+                            <span>뒤흔든다.</span>
+                            <span>우리는 새롭게 입는다.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="trend_item_02 trend1">
+                    <div class="trend_item_02_title">유채색 코트를 입을 용기</div>
+                    <div class="trend_img">
+                        <img src="/vogue_magazine/images/trend_img_02.png" alt="패션 트렌드 이미지">
+                    </div>
+                    <div class="trend_text_02 trend_textbox">
+                        <p class="trend_des">
+                            <span>보그가</span>
+                            <span>한달 전 부터</span>
+                            <span>꾸준히</span>
+                            <span>밀고있는 올 가을</span>
+                            <span>트렌드 컬러</span>
+                            <span>퍼플</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 패션 트렌드2 -->
+            <section id="fashion_trend2">
+                <div class="trend_item_03 trend2">
+                    <div class="trend_img">
+                        <img src="/vogue_magazine/images/trend_img_03.png" alt="패션 트렌드 이미지">
+                    </div>
+                    <div class="trend_text_03 trend_textbox">
+                        <p class="trend_sub_title"> 
+                            <span>단정함에</span>
+                            <span>여백을 더하다</span>
+                        </p>
+                        <p class="trend_des">
+                            <span>클래식한 라인 속에</span>
+                            <span>드러나는 미묘한 공기.</span>
+                            <span>군더더기 없는 실루엣,</span>
+                            <span>절제된 디테일.</span>
+                            <span>우아함은 언제나</span>
+                            <span>단순함에서 시작된다.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="trend_item_04 trend2">
+                    <div class="trend_img">
+                        <img src="/vogue_magazine/images/trend_img_04.png" alt="패션 트렌드 이미지">
+                    </div>
+                    <div class="trend_text_04 trend_textbox">
+                        <p class="trend_sub_title">데님, 클래식 그 이상의 쿨함</p>
+                        <p class="trend_des">
+                            <span>퍼는 볼드하게,</span>
+                            <span>실크는 낮게 흐르고 </span>
+                            <span>트위드는 무게감 있게,</span>
+                            <span>데님은 더 거칠게.</span>
+                            <span>소재의 조합이</span>
+                            <span>가장 강한 스타일을 만든다</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="trend_item_05 trend2">
+                    <div class="trend_item_05_title">호피, 주저하지 말 것</div>
+                    <div class="trend_img">
+                        <img src="/vogue_magazine/images/trend_img_05.png" alt="패션 트렌드 이미지">
+                    </div>
+                    <div class="trend_text_05 trend_textbox">
+                        <p class="trend_des">
+                            <span>패턴은 선언.</span>
+                            <span>당당함이</span>
+                            <span>스타일을 증명한다.</span>
+                            <span>밤의 조명 아래,</span>
+                            <span>대담함</span>
+                            <span>가장 빛난다.</span>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 패션 피플 -->
+            <section id="fashion_people">
+                <div class="fashion_people_container">
+                    <div class="fashion_people_textbox">
+                        <p class="fashion_people_title">이영애</p>
+                        <p class="fashion_people_des">
+                            <span>“패션은 나를 표현하는 가장 고요한 언어예요.”</span>
+                            <span>단정함 속의 강인함, 절제된 선의 아름다움. 이영애의 스타일은 오늘도 시간 위에 머문다.</span>
+                        </p>
+                    </div>
+                    <div class="fashion_people_img_under">
+                        <img src="/vogue_magazine/images/fashion_people_img_00.png" alt="패션 피플 이미지">
+                    </div>
+                    <div class="fashion_people_img_up">
+                        <img src="/vogue_magazine/images/fashion_people_img_01.png" alt="패션 피플 이미지">
+                    </div>
+                </div>
+            </section>
+
+            <!-- 패션 모델 -->
+            <section id="fashion_model">
+                <div class="fashion_model_title">
+                    가장 동시대적인 슈퍼모델 Eddie Campbell
+                </div>
+                <div class="fashion_model_text">
+                    <p>
+                        "We&rsquo;re working on fresh collections <br>
+                        you&rsquo;ll love, based on feedback from <br>
+                        travelers just like you."
+                    </p>
+                </div>
+                <div class="fashion_model_img">
+                    <div><img src="/vogue_magazine/images/supermodel_00.png" alt="패션 모델 이미지"></div>
+                    <div><img src="/vogue_magazine/images/supermodel_01.png" alt="패션 모델 이미지"></div>
+                    <div><img src="/vogue_magazine/images/supermodel_02.png" alt="패션 모델 이미지"></div>
+                </div>
+            </section>
+
+            <!-- 패션 포인트 매거진 -->
+            <div id="fashion_pick_wrap">
+                <section id="fashion_pick">
+                    <div class="fashion_pick_left">
+                        <p class="fashion_pick_title">대지를 가로지르는 쾌감, 땅의 박동으로 만든 옷</p>
+                        <p class="fashion_pick_text">
+                            Neo-bourgeois. 럭셔리와 하이엔드를 뛰어넘는 패션과 라이프스타일.
+                        </p>
+                        <p class="fashion_pick_text">
+                            승마, 다도, 드라이빙, 휴식, 하이파이, 예술 등으로 오감을 만족시키며 상류층의 취향과 취미를 만끽하는 당대 부르주아적 패션 일상에 대한 지극히 ‘보그다운’ 기록.
+                        </p>
+                        <p class="fashion_pick_text">
+                            동시대적 식견과 변별력을 통해 클래식을 영위하는가 하면, 탁월한 감식안으로 시대상을 타인보다 신속히 수용하되 유행에 매몰되진 않는다.     
+                        </p>
+                        <p class="fashion_pick_text">
+                            HOOD ON 아르헨티나의 고원지대부터 스코틀랜드의 ‘하이랜드’, 뉴질랜드와 호주의 평원까지. 로로피아나(Loro Piana)의 가을 컬렉션은 대지를 가로지르는 전통에서 아이디어를 얻었다. 그 중심에는 승마 문화를 담은 ‘로로 하이랜드 캡슐 컬렉션’이 자리한다. 스코틀랜드와의 오랜 인연을 담은 컬렉션엔 클래식한 룩이 가득하다.
+                        </p>
+                    </div>
+                    <div class="fashion_pick_middle">
+                        <div><img src="/vogue_magazine/images/fashion_pick_middle_00.png" alt="패션 포인트 매거진 이미지"></div>
+                        <div><img src="/vogue_magazine/images/fashion_pick_middle_01.png" alt="패션 포인트 매거진 이미지"></div>
+                        <div><img src="/vogue_magazine/images/fashion_pick_middle_02.png" alt="패션 포인트 매거진 이미지"></div>
+                    </div>
+                    <div class="fashion_pick_right">
+                        <img src="/vogue_magazine/images/fashion_pick_right.png" alt="패션 포인트 매거진 이미지">
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- 뷰티 인트로 검정색 배경 -->
+    <div id="beauty_intro_wrap"></div>
+
+    <!-- 뷰티 컨텐츠 -->
+    <div id="beauty_contents_wrap">
+        <!-- 뷰티 컨텐츠 inner 컨테이너 *5 -->
+        <div class="beauty_contents_container">
+            <!-- 뷰티 컨텐츠 카테고리-->
+            <section id="beauty_category">
+                <div class="beauty_intro_video">
+                    <video id="beautyVideo" preload="auto" autoplay muted loop>
+                        <source src="/vogue_magazine/images/beauty.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="beauty_category_des">
+                    “Beauty essentials updated weekly, 
+                    <br>inspired by our community&rsquo;s favorites. 
+                    <br>Find your new must-have today.”
+                </div>
+                <div class="beauty_shape_container">
+                    <div class="beauty_shape_left"></div>
+                    <div class="beauty_shape_right"></div>
+                </div>
+                <div class="beauty_category_title">Beauty</div>
+            </section>
+
+            <!-- 뷰티 트렌드1 -->
+            <section id="beauty_trend1">
+                <div class="beauty_trend_container1"> 
+                    <div class="beauty_trend_item_00">
+                        <div class="trend_img">
+                            <img src="/vogue_magazine/images/beauty_1.png" alt="뷰티 트렌드 이미지">
+                        </div>
+                        <div class="beauty_trend_text_00">
+                            <p class="beauty_trend_title">Make-up</p>
+                            <p class="trend_sub_title">
+                                크리스탈, 현재진행형의 뷰티 아이콘
+                            </p>
+                        </div>
+                    </div>
+                    <div class="beauty_trend_item_01">
+                        <div class="beauty_img">
+                            <img src="/vogue_magazine/images/beauty_2.png" alt="뷰티 트렌드 이미지">
+                        </div>
+                        <div class="beauty_trend_text_01">
+                            <p class="trend_des">
+                                Comfort Creation <보그>는 자연스러운 메이크업 룩으로 랑콤이 추구하는 프랑스 뷰티 정신을 크리스탈의 얼굴에 담았다. 타고난 것처럼 맑고 자연스러운 피부 표현에 우아한 립, 은은한 윤기가 그것이다. 빛나는 피부는 '뗑 이돌 케어 앤 글로우 파운데이션 #PO-01', 입술은 '압솔뤼 루즈 인티마뜨 #218 누드 로즈'. 제품은 랑콤.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="beauty_trend_item_02">
+                        <div class="beauty_img">
+                            <img src="/vogue_magazine/images/beauty_3.png" alt="뷰티 트렌드 이미지">
+                        </div>
+                        <div class="beauty_trend_text_02">
+                            <p class="trend_des">
+                                가장 현재적인 모던 뷰티 아이콘으로서 크리스탈은 자신의 영역을 확장하고 있다. 삶의 주도권을 쥔 신세대 여성의 롤모델이기도 한 그녀
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- 뷰티 트렌드2 -->
+            <section id="beauty_trend2">
+                <div class="beauty_trend_container2"> 
+                    <div class="beauty_trend_item_03">
+                        <div class="trend_img">
+                            <img src="/vogue_magazine/images/beauty_4.png" alt="뷰티 트렌드 이미지">
+                        </div>
+                        <div class="beauty_trend_text_03">
+                            <p class="trend_sub_title">
+                                샬롯틸버리의 아름다운 무결점 캔버스
+                            </p>
+                            <p class="trend_des">
+                                샬롯 틸버리의 매직 크림, 플로리스 파운데이션, 세팅 스프레이로 도자기처럼 매끈한 피부를 완성했다. 락앤콜 아이 펜슬과 슈퍼 누드 이지 아이 팔레트로 코럴·브릭·블랙 톤을 활용해 그윽한 누드 브라운 아이 메이크업을 연출했다. 미디엄 립 라이너로 입술을 가득 채워 정교한 누드 립으로 마무리했다.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="beauty_trend_item_04">
+                        <div class="beauty_img">
+                            <img src="/vogue_magazine/images/beauty_5.png" alt="뷰티 트렌드 이미지">
+                        </div>
+                        <div class="beauty_trend_text_04">
+                            <p class="trend_des">
+                                Soft Authority 부드러운 고품질 포뮬러와 대담한 표현. 샬롯틸버리는 그 경계에서 적절한 균형을 이루며 대중을 현혹한다. 그리하여 누구나 다가가고, 누구나 변신할 수 있는 뷰티 초상을 그려냈다.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="beauty_trend_item_05">
+                        <div class="beauty_img">
+                            <img src="/vogue_magazine/images/beauty_6.png" alt="뷰티 트렌드 이미지">
+                        </div>
+                        <div class="beauty_trend_text_05">
+                            <p class="trend_des">
+                                Clear Contrast 투명하고 맑거나, 강렬하고 매혹적이거나. &lsquo;NEW 에어브러쉬 플로리스 파운데이션'으로 설계한 베이스 위에서는 어떤 메이크업도 실현 가능하다. 시크한 세미 스모키 메이크업 역시 파운데이션과 '에어브러쉬 플로리스 세팅 스프레이 매트'의 완벽한 앙상블을 통해 이룩했다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--뷰티 샤넬 미스트 -->
+            <section id="beauty_chanel">
+                <div class="beauty_chanel_container">
+                    <div class="beauty_chanel_textbox">
+                        <p class="beauty_chanel_title">
+                            샤넬, &lsquo;N°1 DE CHANEL <br>레드 까멜리아 세럼 인 미스트’ 출시
+                        </p>
+                        <p class="beauty_chanel_des">
+                            샤넬이 수분과 생기를 더하는 첫 단계 안티에이징 세럼 인 미스트를 선보인다.
+                        </p>
+                    </div>
+                    <div class="beauty_chanel_img_under">
+                        <img src="/vogue_magazine/images/photo_1.png" alt="뷰티 샤넬 미스트 이미지">
+                    </div>
+                    <div class="beauty_chanel_img_up">
+                        <img src="/vogue_magazine/images/photo_2.png" alt="뷰티 샤넬 미스트 이미지">
+                    </div>
+                </div>
+            </section>
+
+            <!-- 뷰티 아이템소개-->
+            <section id="beauty_products">
+                <div class="beauty_product_container">
+                    <div class="beauty_product">
+                        <img src="/vogue_magazine/images/Ydown_1.png" alt="뷰티 아이템소개 이미지">
+                        <p class="beauty_product_text">강력한 세팅 ‘데일리 볼륨업 컬크림’</p>
+                    </div>
+                    <div class="beauty_product">
+                        <img src="/vogue_magazine/images/Ydown_2.png" alt="뷰티 아이템소개 이미지">
+                        <p class="beauty_product_text">스퀘어 네일 &lsquo;Fiery Red #999&rsquo;</p>
+                    </div>
+                    <div class="beauty_product">
+                        <img src="/vogue_magazine/images/Ydown_3.png" alt="뷰티 아이템소개 이미지">
+                        <p class="beauty_product_text">우아한 아우라 ‘엘릭서 얼팀’</p>
+                    </div>
+                    <div class="beauty_product">
+                        <img src="/vogue_magazine/images/Ydown_4.png" alt="뷰티 아이템소개 이미지">
+                        <p class="beauty_product_text">퍼플 에디션 &lsquo;#125R 로즈 윗 어 똔&rsquo;</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 패션 포인트 매거진 -->
+            <div id="beauty_pick_wrap">
+                <section id="beauty_pick">
+                    <div class="beauty_pick_left">
+                        <p class="beauty_pick_title">한소희라는 이름의 컬러</p>
+                        <p class="beauty_pick_text">
+                            눈부신 색채, 럭셔리, 여성성으로 점철된 크리스챤 디올 뷰티와 이제는 하나의 장르가 된 ‘한소희’의 홀리데이 컬러 심포니.
+                        </p>
+                        <p class="beauty_pick_text">
+                            여성의, 여성에 의한, 여성을 위한 크리스챤 디올 뷰티와 <보그> 그리고 한소희가 재결합했다. 지난해 11월 촬영에 이어 정확히 1년 만이다.
+                        </p>
+                        <p class="beauty_pick_text">
+                            FROM HERE 크리스챤 디올 뷰티 제품은 항상 클래식하고 매력적인 작품이다. 이것이 디올 하우스의 힘이다. 크리스챤 디올 뷰티의 메이크업뿐 아니라 꾸뛰르도 마찬가지다. 의상은 디올(Dior).
+                        </p>
+                        <p class="beauty_pick_text">
+                            THE ICONIC 크리스챤 디올 뷰티의 제품을 사용하면 ‘반드시 아름다워진다’는 믿음이 있다. 이 신뢰가 확고해진 <보그>와 한소희는 상상을 뛰어넘는 아이 메이크업에 도전했다. 준비물은 단 두 가지. ‘디올쇼 5 꿀뢰르 #663 생토노레’와 ‘디올쇼 아이코닉 오버컬 #664 브릭’. 골드 네일은 ‘디올 베르니 탑 코트 #114 뤼미에르(홀리데이 리미티드 에디션)&rsquo;. 제품은 크리스챤 디올 뷰티.
+                        </p>
+                    </div>
+                    <div class="beauty_pick_middle">
+                        <div><img src="/vogue_magazine/images/beauty_middle_1.png" alt="뷰티 포인트 매거진 이미지"></div>
+                        <div><img src="/vogue_magazine/images/beauty_middle_2.png" alt="뷰티 포인트 매거진 이미지"></div>
+                        <div><img src="/vogue_magazine/images/beauty_middle_3.png" alt="뷰티 포인트 매거진 이미지"></div>
+                    </div>
+                    <div class="beauty_pick_right">
+                        <img src="/vogue_magazine/images/beauty_right.png" alt="뷰티 포인트 매거진 이미지">
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- 엔딩크레딧 배경 -->
+    <div id="ending_credit"> 
+        <div class="ending_credit_wrap">
+            <div class="ending_credit_text">
+                <p class="ending_credit_title">VOGUE KOREA PRODUCTION</p>
+                <div class="staff">
+                    <p>Creative Director: 홍길동</p>
+                    <p>Web Designer: 김보그</p>
+                    <p>Editor-in-Chief: 박코리아</p>
+                    <p>Frontend Developer: 이자바스크립트</p>
+                    <p>Photographers: 윤빛그림, 정포커스</p>
+                    <p>Writers: 문에디터, 강콘텐츠</p>
+                </div>
+                <div class="thanks">
+                    <p>Special Thanks to: CHANEL, GUCCI, Seoul Fashion Week</p>
+                    <p>Filmed on location in Seoul, South Korea</p>
+                </div>
+            </div>
+        </div>
+    </div>    
+
+    <!-- 엔딩 비디오 -->
+    <div id="ending_video"> 
+        <div class="ending_video_text">
+            <p>“This isn&rsquo;t the end. It&rsquo;s just the credits.”</p>
+            <p>FOLLOW US</p>
+        </div>
+        <div class="ending_video"> 
+            <video id="endingVideo" preload="auto" autoplay muted loop>
+                <source src="/vogue_magazine/images/endingVideo.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>    
+    
+    <!-- 하단영역 -->
+    <footer>
+        <p class="footer_title">VOGUE</p>
+        <ul class="footer_list">
+            <li>FAQ & 공지사항</li>
+            <li>매장안내</li>
+            <li>고객센터</li>
+            <li>제품지원</li>
+        </ul>
+    </footer>
+</body>
+</html>
